@@ -11,3 +11,8 @@
 #### Content Security Policy (CSP)
 
 TODO
+
+
+### Catchphrases
+
+* risk = likelihood × impact
