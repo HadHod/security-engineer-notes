@@ -1,0 +1,1 @@
+* https://moje.cert.pl/
