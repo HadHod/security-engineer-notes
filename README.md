@@ -1,18 +1,6 @@
 # Security Engineer Notes
 
-### Topics
+Table of Contents
 
-#### Cross-site scripting (XSS)
-
-* Reflected XSS, where the malicious script comes from the current HTTP request.
-* Stored XSS, where the malicious script comes from the website's database.
-* DOM-based XSS, where the vulnerability exists in client-side code rather than server-side code.
-
-#### Content Security Policy (CSP)
-
-TODO
-
-
-### Catchphrases
-
-* risk = likelihood × impact
+1. [Knowledge](KNOWLEDGE.md)
+2. [Catchphrases](CATCHPHRASES.md)
